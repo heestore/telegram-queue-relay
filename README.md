@@ -1,5 +1,7 @@
 # telegram-queue-relay
 
+![license](https://img.shields.io/badge/license-MIT-blue) ![node](https://img.shields.io/badge/node-%3E%3D18-brightgreen) ![dependencies](https://img.shields.io/badge/dependencies-none-lightgrey) ![platform](https://img.shields.io/badge/platform-Linux%20(systemd)-informational)
+
 텔레그램 봇을 **개인 에이전트·작업 큐의 입력 창구**로 쓰는 가벼운 릴레이다. 텔레그램 웹훅을 받아 큐에 쌓고, 당신의 에이전트(워커)가 롱폴링으로 가져가 처리한다. 의존성 없이 Node.js 표준 모듈만 쓴다(한 파일, 약 400줄).
 
 ```
@@ -110,6 +112,10 @@ RELAY_URL=http://127.0.0.1:8080 QUEUE_KEY=<.env 와 같은 값> node examples/po
 - `.env` 는 커밋하지 않는다(`.gitignore` 포함). systemd 설치 시 `/etc/<서비스>.env` 는 `600`.
 - 로그에 토큰·메시지 본문·외부 chat_id 를 남기지 않는다.
 - 봇 username 은 공개나 마찬가지다 — 접근 제한은 토큰이 아니라 `ALLOWED_CHAT_IDS` 로 한다.
+
+## 토픽
+
+`telegram` · `telegram-bot` · `webhook` · `message-queue` · `relay` · `nodejs` · `self-hosted` · `long-polling` · `systemd` · `ai-agent`
 
 ## 라이선스
 
